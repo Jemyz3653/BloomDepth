@@ -1,3 +1,11 @@
+## Minecraft 26.4 — 1.1.1+26.4
+
+Updated the Fabric toolchain and compatibility target for Minecraft 26.4.
+
+Requires Java 25, Fabric Loader 0.20.1 or later, and Fabric API 0.169.3+26.4 or later for Minecraft 26.4.
+
+[Download the 26.4 JAR](releases/bloomdepth-1.1.1+26.4.jar?raw=true).
+
 # BloomDepth 3D Flowers 1.1.0
 
 Minecraft Java 26.3 · Fabric Loader 0.19.5+ · Java 25 · Client + Server.
